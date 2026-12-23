@@ -2,6 +2,9 @@
 echo "entering ${BASH_SOURCE[0]:-${(%):-%N}}"
 
 #
+git config --global user.email "$(defaults read MobileMeAccounts Accounts | awk -F'"' '/AccountID =/ {print $2; exit}')"
+
+#
 if ! command -v brew > /dev/null; then
   /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
   echo 'eval "$(/opt/homebrew/bin/brew shellenv zsh)"' >> ~/.zprofile

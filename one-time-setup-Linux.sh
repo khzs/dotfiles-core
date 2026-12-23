@@ -5,6 +5,11 @@ echo "entering ${BASH_SOURCE[0]:-${(%):-%N}}"
 patch --forward --reject-file=- ~/.bashrc ~/.config/dotfiles-core/copy/bashrc.patch
 
 #
+if [ -z "$(git config --global user.email)" ]; then
+  printf 'git - email: '; IFS= read -r email; git config --global user.email "$email"
+fi
+
+#
 sudo apt install -y fzf zoxide
 
 #
