@@ -10,7 +10,7 @@ if ! command -v brew > /dev/null; then
   echo 'eval "$(/opt/homebrew/bin/brew shellenv zsh)"' >> ~/.zprofile
   eval "$(/opt/homebrew/bin/brew shellenv zsh)"
 fi
-brew install zsh-autosuggestions wget ffmpeg yt-dlp fzf zoxide beyond-compare zed -y
+brew install zsh-autosuggestions lndir wget ffmpeg yt-dlp fzf zoxide beyond-compare zed -y
 ln -s "/Applications/Beyond Compare.app/Contents/MacOS/bcomp" ~/.local/bin/bcompare
 ln -s "/Applications/Zed.app/Contents/MacOS/cli" ~/.local/bin/zed
 
