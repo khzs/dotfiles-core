@@ -19,7 +19,6 @@ lndir ~/.config/dotfiles-core/config-overlay ~/.config
 [ ! -f ~/.config/zed/settings.json ] && mkdir -p ~/.config/zed && cp ~/.config/dotfiles-core/copy/zed.base ~/.config/zed/settings.json
 
 #
-brew install --cask font-adwaita-mono-nerd-font      # Mono = basic; Mono ... Mono = smaller icons in yazi
 brew install bat micro yazi starship midnight-commander lazygit fresh-editor pi-coding-agent -y
 pi install npm:pi-web-access
 mkdir ~/.pi/agent/extensions/
