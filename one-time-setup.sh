@@ -7,6 +7,10 @@ git config --global pull.rebase true
 git config --global push.autoSetupRemote true
 git config --global core.excludesFile ~/.gitignore_global
 
+if [ -z "$(git config --global user.name)" ]; then
+  printf 'git - full name: '; IFS= read -r name; git config --global user.name "$name"
+fi
+
 # symlink
 lndir ~/.config/dotfiles-core/config-overlay ~/.config
 [ ! -f ~/.gitignore_global ] && cp ~/.config/dotfiles-core/copy/.gitignore_global.base ~/.gitignore_global
