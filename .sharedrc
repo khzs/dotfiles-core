@@ -28,6 +28,8 @@ alias ..='cd .. ; ll'
 
 mkcd()    {               mkdir "$@" && cd "$@"                                                                               ; }
 
+zipp()    {               zippable_folder="${PWD:t}"; 7z a "../$zippable_folder.7z" . && cd ..                                ; }
+
 dbt()     { set -x ;      docker build -t $(pwd | xargs basename) .                                 ; { set +x; } 2>/dev/null ; }
 
 dotfiles-upgrade()  {     cd ~/.config/dotfiles-core ; source dotfiles-upgrade.sh ; cd -                                      ; }
